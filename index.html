@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Ronaldo Rumbewas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Menggunakan Phosphor Icons untuk ikon yang modern dan bersih -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+            color: #cbd5e1; /* Slate 300 */
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- Navigasi -->
+    <nav class="fixed w-full z-50 glass-card border-b border-slate-800 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="image_32ed20.jpg" onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Ronaldo+Rumbewas&size=128&background=0D8ABC&color=fff'" alt="Foto Profil Ronaldo" class="w-10 h-10 rounded-full object-cover border-2 border-blue-500 shadow-md">
+                    <span class="font-bold text-lg text-white tracking-wider hidden sm:block">Ronaldo<span class="text-blue-500">.</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#beranda" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Beranda</a>
+                        <a href="#tentang" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Tentang</a>
+                        <a href="#keahlian" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Keahlian</a>
+                        <a href="#pengalaman" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Pengalaman</a>
+                        <a href="#pendidikan" class="hover:text-blue-400 transition-colors px-3 py-2 rounded-md text-sm font-medium">Pendidikan</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#kontak" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-medium transition-all shadow-lg shadow-blue-500/30">Hubungi Saya</a>
+                </div>
+                <!-- Tombol Menu Mobile -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="toggleMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none">
+                        <i class="ph ph-list text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Menu Mobile -->
+        <div class="md:hidden hidden bg-slate-900 border-b border-slate-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#beranda" class="block hover:bg-slate-800 hover:text-white px-3 py-2 rounded-md text-base font-medium">Beranda</a>
+                <a href="#tentang" class="block hover:bg-slate-800 hover:text-white px-3 py-2 rounded-md text-base font-medium">Tentang</a>
+                <a href="#keahlian" class="block hover:bg-slate-800 hover:text-white px-3 py-2 rounded-md text-base font-medium">Keahlian</a>
+                <a href="#pengalaman" class="block hover:bg-slate-800 hover:text-white px-3 py-2 rounded-md text-base font-medium">Pengalaman</a>
+                <a href="#pendidikan" class="block hover:bg-slate-800 hover:text-white px-3 py-2 rounded-md text-base font-medium">Pendidikan</a>
+                <a href="#kontak" class="block hover:bg-slate-800 text-blue-400 px-3 py-2 rounded-md text-base font-medium">Hubungi Saya</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bagian Beranda (Hero) -->
+    <section id="beranda" class="pt-32 pb-20 md:pt-48 md:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+        <div class="flex-1 space-y-6 text-center md:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-sm text-blue-400 font-medium">
+                <i class="ph ph-rocket-launch"></i> Tersedia untuk peluang baru
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">
+                Halo, Saya <br/>
+                <span class="gradient-text">Ronaldo Rumbewas</span>
+            </h1>
+            <h2 class="text-xl md:text-2xl font-medium text-slate-400">
+                Technology Developer
+            </h2>
+            <p class="text-lg text-slate-400 max-w-2xl mx-auto md:mx-0">
+                "Surpass your limit, and never stop learning."
+            </p>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start pt-4">
+                <a href="#pengalaman" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-all shadow-lg shadow-blue-500/25 flex items-center gap-2">
+                    Lihat Pengalaman <i class="ph ph-arrow-right"></i>
+                </a>
+                <a href="Ronaldo Rumbewas CV.pdf" download="Ronaldo Rumbewas CV.pdf" target="_blank" class="bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white px-6 py-3 rounded-lg font-medium transition-all flex items-center gap-2">
+                    Unduh CV <i class="ph ph-download-simple"></i>
+                </a>
+            </div>
+        </div>
+        <div class="flex-1 flex justify-center md:justify-end relative">
+            <div class="absolute inset-0 bg-blue-500/20 blur-[100px] rounded-full"></div>
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-slate-800 overflow-hidden relative z-10 shadow-2xl">
+                <!-- Fallback gambar menggunakan onerror jika gambar lokal tidak terdeteksi di preview -->
+                <img src="image_32ed20.jpg" onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=Ronaldo+Rumbewas&size=512&background=0D8ABC&color=fff'" alt="Foto Profil Ronaldo" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang Saya -->
+    <section id="tentang" class="py-20 bg-slate-900/50 border-y border-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="flex-1 space-y-6">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-12 h-1 bg-blue-600 rounded-full"></div>
+                        <h2 class="text-3xl font-bold text-white">Tentang Saya</h2>
+                    </div>
+                    <p class="text-slate-300 leading-relaxed text-lg">
+                        Sebagai <strong>Technology Developer</strong> yang mendukung proses bisnis perusahaan pertambangan, khususnya di tambang bawah tanah (underground mine).
+                    </p>
+                    <p class="text-slate-400 leading-relaxed text-lg">
+                        Saya mendedikasikan kemampuan saya untuk mengembangkan, menangani masalah (troubleshoot), dan memelihara seluruh sistem teknologi baik perangkat keras (hardware) maupun perangkat lunak (software). Saya juga mengimplementasikan Teknologi AI untuk mendukung seluruh proses bisnis pertambangan, memberikan solusi, dan bekerja secara aman untuk mencapai target produksi.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6">
+                        <div class="glass-card p-5 rounded-xl">
+                            <h3 class="text-white font-semibold mb-3 flex items-center gap-2">
+                                <i class="ph ph-translate text-blue-500 text-xl"></i> Bahasa
+                            </h3>
+                            <ul class="space-y-2 text-slate-400">
+                                <li>• Bahasa Inggris (Aktif)</li>
+                                <li>• Bahasa Indonesia (Aktif)</li>
+                            </ul>
+                        </div>
+                        <div class="glass-card p-5 rounded-xl">
+                            <h3 class="text-white font-semibold mb-3 flex items-center gap-2">
+                                <i class="ph ph-brain text-blue-500 text-xl"></i> Kepribadian
+                            </h3>
+                            <ul class="space-y-1 text-slate-400 text-sm">
+                                <li>• ENTJ Person</li>
+                                <li>• Adaptable in all conditions</li>
+                                <li>• Open Minded & Reliable</li>
+                                <li>• Good Communication</li>
+                                <li>• Care to others</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Keahlian -->
+    <section id="keahlian" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">Keahlian Teknis</h2>
+                <p class="text-slate-400">Berbagai kompetensi yang saya kembangkan untuk memberikan solusi teknologi terbaik di lingkungan industri.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Item Keahlian -->
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-network text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">Network Troubleshooting</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-wrench text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">Mechanic</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-device-mobile text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">Mobile Developer</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-database text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">ETL Developer</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-chart-bar text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">BI Developer</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-robot text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">AI Prompt Engineer</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-hard-drives text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">HW & SW Maintenance</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group">
+                    <i class="ph ph-flashlight text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">Underground Tech Dev</h3>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center hover:-translate-y-1 transition-transform cursor-default group col-span-2 md:col-span-3 lg:col-span-4 max-w-md mx-auto w-full">
+                    <i class="ph ph-lightning text-4xl text-slate-500 group-hover:text-blue-500 transition-colors mb-4 block"></i>
+                    <h3 class="font-medium text-white">Electrical Low Voltage</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Pengalaman -->
+    <section id="pengalaman" class="py-20 bg-slate-900/50 border-y border-slate-800/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="w-12 h-1 bg-blue-600 rounded-full"></div>
+                <h2 class="text-3xl font-bold text-white">Pengalaman Kerja</h2>
+            </div>
+
+            <!-- Timeline -->
+            <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-700 before:to-transparent">
+
+                <!-- Pekerjaan 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-900 text-blue-500 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="ph ph-briefcase"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl border border-blue-500/30">
+                        <div class="flex items-center justify-between mb-1">
+                            <h3 class="font-bold text-lg text-white">PT Freeport Indonesia, Jakarta</h3>
+                            <span class="text-sm font-medium text-blue-400 bg-blue-500/10 px-2 py-1 rounded">2023 - Sekarang</span>
+                        </div>
+                        <p class="text-white font-medium mb-3">Business Intelligence and Custom Apps Developer</p>
+                        <ul class="text-slate-400 text-sm space-y-2 list-disc list-inside">
+                            <li>Provide solutions for all reported issue and support users in all Area of PTFI, North America, India, Australia.</li>
+                            <li>Involved in employee development and soft skills enhancement.</li>
+                            <li>Create a teamwork with another divisions to resolve outage issues.</li>
+                            <li>Help team by share knowledge for continously improvement.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pekerjaan 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-slate-800 text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="ph ph-briefcase"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1">
+                            <h3 class="font-bold text-lg text-white">Trakindo Utama</h3>
+                            <span class="text-sm font-medium text-slate-400 mt-1 sm:mt-0">2021 - 2023</span>
+                        </div>
+                        <p class="text-slate-300 font-medium mb-3">Tembagapura Division</p>
+                        <ul class="text-slate-400 text-sm space-y-2 list-disc list-inside">
+                            <li>Maintenance system both minegem and minestar technology to support GBC production division.</li>
+                            <li>Troubleshoot failure cisco network system switch like blue box, network hub, power hub.</li>
+                            <li>Develop PRTG architecture to trace network topology system and connected architecture devices on GBC mine.</li>
+                            <li>Fix load haul dump technical and mechanical problem as a technician.</li>
+                            <li>Deploy network system at GBC panel to make load haul dump coorporate with operator at OB 4.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pekerjaan 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-slate-800 text-slate-400 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                        <i class="ph ph-briefcase"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-6 rounded-xl">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-1">
+                            <h3 class="font-bold text-lg text-white">Kalam Kudus Timika</h3>
+                            <span class="text-sm font-medium text-slate-400 mt-1 sm:mt-0">2020 - 2021</span>
+                        </div>
+                        <p class="text-slate-300 font-medium mb-3">IT Teacher & Network Administrator</p>
+                        <ul class="text-slate-400 text-sm space-y-2 list-disc list-inside">
+                            <li>Create network system to communicate every computer and printer.</li>
+                            <li>Troubleshoot failure system of computer, printer, and network system.</li>
+                            <li>Maintenance information system of administration data.</li>
+                            <li>Teaching students as an IT teacher.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Pendidikan -->
+    <section id="pendidikan" class="py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-4 mb-12">
+                <div class="w-12 h-1 bg-blue-600 rounded-full"></div>
+                <h2 class="text-3xl font-bold text-white">Pendidikan</h2>
+            </div>
+
+            <div class="glass-card p-8 rounded-2xl relative overflow-hidden group">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full blur-3xl -mr-10 -mt-10 transition-transform group-hover:scale-150"></div>
+                
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 relative z-10">
+                    <div>
+                        <div class="flex items-center gap-2 text-blue-400 font-medium mb-2">
+                            <i class="ph ph-graduation-cap text-2xl"></i> 
+                            <span>Maret 2019</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-2">University of National Development "Veteran" Yogyakarta</h3>
+                        <p class="text-lg text-slate-300 mb-4">Bachelor of Information Technology Engineering</p>
+                        
+                        <div class="bg-slate-900/50 p-4 rounded-lg border border-slate-700/50">
+                            <h4 class="text-sm font-semibold text-white mb-1">Judul Skripsi (Thesis):</h4>
+                            <p class="text-sm text-slate-400 italic">"Penerapan Teknologi Geofencing Sebagai Antisipasi Tindakan Kriminal Dengan Implementasi Algoritma Equirectangular Berbasis Android"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col items-center justify-center min-w-[120px] bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <span class="text-slate-400 text-sm mb-1">IPK / GPA</span>
+                        <span class="text-3xl font-bold text-blue-400">3.19</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak -->
+    <section id="kontak" class="py-20 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-8">Mari Terhubung</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto mb-12">Tertarik untuk berdiskusi tentang teknologi, peluang kerja sama, atau sekadar menyapa? Jangan ragu untuk menghubungi saya melalui kontak di bawah ini.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <!-- Tautan Email (Copy to Clipboard) -->
+                <button onclick="copyEmail()" class="glass-card flex items-center gap-4 p-4 pr-8 rounded-full hover:bg-slate-800 transition-colors border border-slate-700 w-full sm:w-auto text-left cursor-pointer focus:outline-none">
+                    <div class="w-12 h-12 rounded-full bg-blue-600/20 text-blue-500 flex items-center justify-center text-2xl shrink-0">
+                        <i class="ph ph-copy"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm text-slate-400">Email</p>
+                        <p class="text-white font-medium">ronaldorumbewas@gmail.com</p>
+                    </div>
+                </button>
+                
+                <!-- Tautan WhatsApp (wa.me) -->
+                <a href="https://wa.me/6282241231975" target="_blank" rel="noopener noreferrer" class="glass-card flex items-center gap-4 p-4 pr-8 rounded-full hover:bg-slate-800 transition-colors border border-slate-700 w-full sm:w-auto">
+                    <div class="w-12 h-12 rounded-full bg-blue-600/20 text-blue-500 flex items-center justify-center text-2xl shrink-0">
+                        <i class="ph ph-whatsapp-logo"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-sm text-slate-400">Telepon / WhatsApp</p>
+                        <p class="text-white font-medium">+62 822 4123 1975</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-slate-500 text-sm bg-slate-950">
+        <p>&copy; 2026 Ronaldo Rumbewas.</p>
+    </footer>
+
+    <!-- Toast Notification (Pop up) -->
+    <div id="toast" class="fixed bottom-10 left-1/2 -translate-x-1/2 transform translate-y-20 opacity-0 transition-all duration-300 bg-blue-600 text-white px-5 py-3 rounded-full shadow-lg shadow-blue-500/30 flex items-center gap-2 z-50 pointer-events-none">
+        <i class="ph ph-check-circle text-xl"></i>
+        <span class="font-medium">Teks disalin!</span>
+    </div>
+
+    <!-- Script Interaktif -->
+    <script>
+        // Logika menu mobile
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Efek blur/background pada navbar saat di-scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-lg');
+                navbar.style.background = 'rgba(15, 23, 42, 0.9)';
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.style.background = 'rgba(30, 41, 59, 0.7)';
+            }
+        });
+
+        // Logika Salin Email
+        function copyEmail() {
+            // Membuat elemen input sementara untuk menyalin teks (kompatibel untuk berbagai browser)
+            const tempInput = document.createElement("input");
+            tempInput.value = "ronaldorumbewas@gmail.com";
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            // Menampilkan pop-up toast
+            const toast = document.getElementById('toast');
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            // Menyembunyikan pop-up setelah 3 detik
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
